@@ -1,0 +1,82 @@
+{
+  "mlp_baseline": {
+    "test_acc": 0.6192592592592593,
+    "macro_precision": 0.615147899843364,
+    "macro_recall": 0.6197333333333334,
+    "macro_f1": 0.615447709684769,
+    "params": 787146,
+    "test_loss": 1.2372435331344604,
+    "per_class_f1": {
+      "AnnualCrop": 0.6082365364308342,
+      "Forest": 0.8468848996832101,
+      "HerbaceousVegetation": 0.513215859030837,
+      "Highway": 0.40106951871657753,
+      "Industrial": 0.7652645861601085,
+      "Pasture": 0.7289719626168224,
+      "PermanentCrop": 0.4461942257217848,
+      "Residential": 0.47619047619047616,
+      "River": 0.5748344370860927,
+      "SeaLake": 0.7936145952109465
+    }
+  },
+  "cnn_noreg": {
+    "test_acc": 0.9493827160493827,
+    "macro_precision": 0.9488244443209082,
+    "macro_recall": 0.9476444444444445,
+    "macro_f1": 0.9481046045744085,
+    "params": 84250,
+    "test_loss": 0.14848482608795166,
+    "per_class_f1": {
+      "AnnualCrop": 0.920704845814978,
+      "Forest": 0.9878453038674033,
+      "HerbaceousVegetation": 0.9314159292035398,
+      "Highway": 0.9418132611637348,
+      "Industrial": 0.9679144385026738,
+      "Pasture": 0.9415692821368948,
+      "PermanentCrop": 0.905511811023622,
+      "Residential": 0.9758241758241758,
+      "River": 0.9207650273224044,
+      "SeaLake": 0.9876819708846585
+    }
+  },
+  "cnn_reg": {
+    "test_acc": 0.9148148148148149,
+    "macro_precision": 0.9145816950619217,
+    "macro_recall": 0.9129333333333334,
+    "macro_f1": 0.9126597363597858,
+    "params": 84250,
+    "test_loss": 0.2587621808052063,
+    "per_class_f1": {
+      "AnnualCrop": 0.8995433789954338,
+      "Forest": 0.9792349726775956,
+      "HerbaceousVegetation": 0.8583877995642701,
+      "Highway": 0.895774647887324,
+      "Industrial": 0.9432432432432433,
+      "Pasture": 0.9142857142857143,
+      "PermanentCrop": 0.8071519795657727,
+      "Residential": 0.962080173347779,
+      "River": 0.8792134831460674,
+      "SeaLake": 0.9876819708846585
+    }
+  },
+  "resnet18_tl": {
+    "test_acc": 0.9819753086419754,
+    "macro_precision": 0.9810238273217198,
+    "macro_recall": 0.9818222222222222,
+    "macro_f1": 0.9813945039320678,
+    "params": 11181642,
+    "test_loss": 0.05046478658914566,
+    "per_class_f1": {
+      "AnnualCrop": 0.9662921348314607,
+      "Forest": 0.9966703662597114,
+      "HerbaceousVegetation": 0.9733333333333334,
+      "Highway": 0.9867724867724867,
+      "Industrial": 0.9879839786381842,
+      "Pasture": 0.9702970297029703,
+      "PermanentCrop": 0.9532710280373832,
+      "Residential": 0.9922135706340378,
+      "River": 0.9893333333333333,
+      "SeaLake": 0.9977777777777778
+    }
+  }
+}

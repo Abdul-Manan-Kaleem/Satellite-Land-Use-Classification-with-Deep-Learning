@@ -1,0 +1,47 @@
+{
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "counts": {
+    "AnnualCrop": 3000,
+    "Forest": 3000,
+    "HerbaceousVegetation": 3000,
+    "Highway": 2500,
+    "Industrial": 2500,
+    "Pasture": 2000,
+    "PermanentCrop": 2500,
+    "Residential": 3000,
+    "River": 2500,
+    "SeaLake": 3000
+  },
+  "total": 27000,
+  "image_sizes": [
+    [
+      64,
+      64
+    ]
+  ],
+  "modes": [
+    "RGB"
+  ],
+  "mean": [
+    0.3505558669567108,
+    0.3848107159137726,
+    0.4162895977497101
+  ],
+  "std": [
+    0.2030041515827179,
+    0.13769054412841797,
+    0.11643111705780029
+  ],
+  "corrupt": []
+}

@@ -1,0 +1,17 @@
+# environments and caches
+.venv/
+.venv-dml/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# dataset (downloaded automatically by the notebook) and caches
+data/
+# logs and duplicates
+outputs/log_*.txt
+outputs/backup_cpu_runs/
+# generated intermediates (the PDFs / notebook are kept)
+report/report.html
+docs/setup_guide.html
+notebooks/*.html
+notebooks/*_FAILED.ipynb
+.claude/

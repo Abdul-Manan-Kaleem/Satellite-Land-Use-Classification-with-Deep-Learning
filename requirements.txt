@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+flask
+# optional (AMD/Intel GPU on Windows): torch-directml  (needs torch==2.4.1)
+# optional (notebook / report tooling): jupyter nbformat nbconvert python-pptx

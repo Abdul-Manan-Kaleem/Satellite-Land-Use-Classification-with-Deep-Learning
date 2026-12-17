@@ -1,0 +1,90 @@
+{
+  "mlp_baseline": {
+    "best_val_acc": 0.614814817905426,
+    "best_val_loss": 1.1857188940048218,
+    "final_train_acc": 0.8799470899470899,
+    "epochs": 20,
+    "params": 787146,
+    "time_s": 106.20410013198853
+  },
+  "cnn_noreg": {
+    "best_val_acc": 0.9476543068885803,
+    "best_val_loss": 0.157007098197937,
+    "final_train_acc": 0.9788359788359788,
+    "epochs": 15,
+    "params": 84250,
+    "time_s": 322.69748544692993
+  },
+  "cnn_only_dropout": {
+    "best_val_acc": 0.8940740823745728,
+    "best_val_loss": 0.3022255599498749,
+    "final_train_acc": 0.8783597883597883,
+    "epochs": 12,
+    "params": 84250,
+    "time_s": 265.4980549812317
+  },
+  "cnn_only_wd": {
+    "best_val_acc": 0.9469135999679565,
+    "best_val_loss": 0.16640686988830566,
+    "final_train_acc": 0.9719576719576719,
+    "epochs": 12,
+    "params": 84250,
+    "time_s": 266.5880661010742
+  },
+  "cnn_only_aug": {
+    "best_val_acc": 0.934567928314209,
+    "best_val_loss": 0.17889739573001862,
+    "final_train_acc": 0.9391005291005291,
+    "epochs": 12,
+    "params": 84250,
+    "time_s": 275.5629675388336
+  },
+  "cnn_reg": {
+    "best_val_acc": 0.9074074029922485,
+    "best_val_loss": 0.27248474955558777,
+    "final_train_acc": 0.8716931216931217,
+    "epochs": 15,
+    "params": 84250,
+    "time_s": 357.71139645576477
+  },
+  "resnet18_tl": {
+    "best_val_acc": 0.9800000190734863,
+    "best_val_loss": 0.06386718153953552,
+    "final_train_acc": 0.9840740740740741,
+    "epochs": 10,
+    "params": 11181642,
+    "time_s": 716.3641128540039
+  },
+  "cnn_lr_0.0003": {
+    "best_val_acc": 0.7893826961517334,
+    "best_val_loss": 0.5908334851264954,
+    "final_train_acc": 0.7268253968253968,
+    "epochs": 8,
+    "params": 84250,
+    "time_s": 190.31243205070496
+  },
+  "cnn_lr_0.001": {
+    "best_val_acc": 0.8348147869110107,
+    "best_val_loss": 0.47130492329597473,
+    "final_train_acc": 0.7838095238095238,
+    "epochs": 8,
+    "params": 84250,
+    "time_s": 189.76787495613098
+  },
+  "cnn_lr_0.003": {
+    "best_val_acc": 0.8382716178894043,
+    "best_val_loss": 0.4446488320827484,
+    "final_train_acc": 0.8001587301587302,
+    "epochs": 8,
+    "params": 84250,
+    "time_s": 190.3212389945984
+  },
+  "cnn_lr_0.01": {
+    "best_val_acc": 0.8530864119529724,
+    "best_val_loss": 0.4169396162033081,
+    "final_train_acc": 0.8144444444444444,
+    "epochs": 8,
+    "params": 84250,
+    "time_s": 190.96229124069214
+  }
+}
